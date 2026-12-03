@@ -38,6 +38,7 @@ Keyboard shortcuts: **R** or **Enter** runs one election, **N** runs the batch, 
 
 | Country | Election | System | Seats |
 |---|---|---|---|
+| Spain | 2026 | D'Hondt in 52 provinces, 3% threshold | 350 |
 | Spain | 2023 | D'Hondt in 52 provinces, 3% threshold | 350 |
 | United Kingdom | 2024 | First past the post, 650 constituencies | 650 |
 | United States | 2024 | Electoral college: 50 states, DC, and Maine's and Nebraska's districts | 538 electors |
@@ -51,7 +52,7 @@ Keyboard shortcuts: **R** or **Enter** runs one election, **N** runs the batch, 
 
 Each file records its sources and simplifications in its `source` and `notes` fields. In short:
 
-* Vote shares are among the parties that won seats, so small parties and blank votes are left out. Australia, Ireland and Germany also keep an "other" group, because there small parties' votes change the result.
+* Vote shares are among the parties that won seats, so small parties and blank votes are left out. Spain 2026 also keeps five lists without seats: SALF, Podemos, Frente Obrero, PACMA and Democracia21. Australia, Ireland and Germany also keep an "other" group, because there small parties' votes change the result.
 * Compass positions are estimates on the scales of the Chapel Hill Expert Survey, except Spain's, which were set by the authors.
 * A few rules the app can't express are left out, such as Germany's exemption for the Danish minority and New Zealand's electorate seats and overhang.
 
