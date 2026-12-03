@@ -1,4 +1,5 @@
 [
+  { "file": "spain-2026.json", "name": "Spain", "election": "2026 general election", "system": "D'Hondt, 52 provinces", "seats": 350},
   { "file": "spain-2023.json", "name": "Spain", "election": "2023 general election", "system": "D'Hondt, 52 provinces", "seats": 350 },
   { "file": "uk-2024.json", "name": "United Kingdom", "election": "2024 general election", "system": "First past the post, 650 constituencies", "seats": 650 },
   { "file": "us-2024.json", "name": "United States", "election": "2024 presidential election", "system": "Electoral college, 50 states, DC and 5 districts", "seats": 538 },
