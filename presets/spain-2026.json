@@ -1,0 +1,537 @@
+{
+  "version": 6,
+  "title": "Congress of Deputies of Spain",
+  "titleHighlight": "Spain",
+  "election": "General election, 29 November 2026",
+  "source": "Votes by province: provisional count of the Ministry of the Interior (99.99% counted, without the vote from abroad), via generales29n.com. Compass positions: set by the author; the parties new since 2023 are estimates on the same scales.",
+  "notes": "Shares are among the 18 lists included (98.1% of valid votes): the 13 that won seats plus SALF, Podemos, Frente Obrero, PACMA and Democracia21, each only in the provinces where it stood. Minor lists and blank votes are left out. Regional brands count as one party: PSC, PSdeG, PSE-EE, PSIB and PSN as PSOE; Comuns, CHA, Ara Més, the Galician and Basque lists and Unidad del Pueblo Canario as Frente Amplio. In the Valencian Community, Podemos ran inside Compromís–EUPV–Podem–ERPV; in Ceuta, as Paz, Casa y Trabajo. UPN–PP is the joint list in Navarra. D'Hondt in each province with the 3% threshold, applied to the listed parties' votes. Seats are provisional until the general count adds the vote from abroad.",
+  "system": { "type": "dhondt", "threshold": 3 },
+  "swing": "proportional",
+  "voteMode": "exact",
+  "variance": 0,
+  "pollGlobalDev": 3,
+  "seed": "",
+  "hemiSort": "lr",
+  "chamberLayout": "hemicycle",
+  "trendsEnabled": false,
+  "parties": [
+    { "id": "PP", "name": "Partido Popular", "colour": "#1D84CE", "lr": 7, "al": 7, "share": 33.17 },
+    { "id": "PSOE", "name": "Partido Socialista Obrero Español", "colour": "#E30613", "lr": 4, "al": 3.5, "share": 29.45 },
+    { "id": "VOX", "name": "Vox", "colour": "#63BE21", "lr": 8, "al": 9, "share": 16.42 },
+    { "id": "ERC", "name": "Esquerra Republicana de Catalunya", "colour": "#FFB232", "lr": 3, "al": 3, "share": 3.06 },
+    { "id": "FA", "name": "Frente Amplio", "colour": "#D81B60", "lr": 2, "al": 2, "share": 5.45 },
+    { "id": "EHB", "name": "EH Bildu", "colour": "#A3C940", "lr": 2, "al": 1.5, "share": 1.85 },
+    { "id": "JxC", "name": "Junts per Catalunya", "colour": "#20C0B2", "lr": 7, "al": 5.5, "share": 1.55 },
+    { "id": "AA", "name": "Adelante Andalucía", "colour": "#2E9E6B", "lr": 1.5, "al": 2.5, "share": 1.95 },
+    { "id": "CFV", "name": "Compromís–EUPV–Podem–ERPV", "colour": "#F07D00", "lr": 2.5, "al": 2, "share": 1.43 },
+    { "id": "BNG", "name": "Bloque Nacionalista Galego", "colour": "#7FB2E5", "lr": 1.5, "al": 2, "share": 1.03 },
+    { "id": "PNV", "name": "EAJ-PNV", "colour": "#1B7A3E", "lr": 5.5, "al": 5, "share": 0.93 },
+    { "id": "CC", "name": "Coalición Canaria–Primero Canarias", "colour": "#F2D21B", "lr": 6, "al": 5, "share": 0.47 },
+    { "id": "UPN", "name": "UPN–PP (Navarra)", "colour": "#2A52BE", "lr": 7, "al": 6.5, "share": 0.43 },
+    { "id": "SALF", "name": "Se Acabó La Fiesta", "colour": "#6D4C41", "lr": 8.5, "al": 8, "share": 1.67 },
+    { "id": "POD", "name": "Podemos", "colour": "#6B2D83", "lr": 1, "al": 2.5, "share": 0.33 },
+    { "id": "FO", "name": "Frente Obrero", "colour": "#A52A2A", "lr": 2, "al": 8.5, "share": 0.32 },
+    { "id": "PACMA", "name": "Partido Animalista con el Medio Ambiente", "colour": "#7CB342", "lr": 3.5, "al": 2.5, "share": 0.3 },
+    { "id": "D21", "name": "Democracia21", "colour": "#00838F", "lr": 5.5, "al": 3.5, "share": 0.19 }
+  ],
+  "secondAxis": { "low": "Liberty", "high": "Authority", "weight": 50 },
+  "regions": ["Galicia", "Asturias", "Cantabria", "País Vasco", "Navarra", "La Rioja", "Aragón", "Castilla y León", "Cataluña", "Illes Balears", "Comunitat Valenciana", "Región de Murcia", "Comunidad de Madrid", "Castilla-La Mancha", "Extremadura", "Andalucía", "Canarias", "Ceuta", "Melilla"],
+  "districts": [
+    {
+      "District ID": 1,
+      "District Name": "A Coruña",
+      "Seats": 8,
+      "Region": "Galicia",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "BNG", "SALF", "POD", "FO"],
+      "Votes": 722741,
+      "Baseline": { "PP": 42.177, "PSOE": 27.87, "VOX": 8.27, "FA": 1.73, "BNG": 18.729, "SALF": 0.794, "POD": 0.228, "FO": 0.201 }
+    },
+    {
+      "District ID": 2,
+      "District Name": "Lugo",
+      "Seats": 4,
+      "Region": "Galicia",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "BNG", "SALF", "POD", "FO"],
+      "Votes": 203376,
+      "Baseline": { "PP": 50.55, "PSOE": 30.125, "VOX": 5.628, "FA": 0.762, "BNG": 11.94, "SALF": 0.645, "POD": 0.154, "FO": 0.195 }
+    },
+    {
+      "District ID": 3,
+      "District Name": "Ourense",
+      "Seats": 4,
+      "Region": "Galicia",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "BNG", "SALF", "POD", "FO"],
+      "Votes": 189756,
+      "Baseline": { "PP": 51.0, "PSOE": 29.779, "VOX": 5.831, "FA": 0.691, "BNG": 11.742, "SALF": 0.658, "POD": 0.133, "FO": 0.165 }
+    },
+    {
+      "District ID": 4,
+      "District Name": "Pontevedra",
+      "Seats": 7,
+      "Region": "Galicia",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "BNG", "SALF", "POD", "FO"],
+      "Votes": 606414,
+      "Baseline": { "PP": 39.668, "PSOE": 32.292, "VOX": 7.03, "FA": 2.17, "BNG": 17.338, "SALF": 1.008, "POD": 0.27, "FO": 0.224 }
+    },
+    {
+      "District ID": 5,
+      "District Name": "Asturias",
+      "Seats": 7,
+      "Region": "Asturias",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 638437,
+      "Baseline": { "PP": 34.595, "PSOE": 33.653, "VOX": 18.139, "FA": 11.199, "SALF": 0.972, "POD": 0.616, "FO": 0.415, "PACMA": 0.412 }
+    },
+    {
+      "District ID": 6,
+      "District Name": "Cantabria",
+      "Seats": 5,
+      "Region": "Cantabria",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "POD", "FO"],
+      "Votes": 371376,
+      "Baseline": { "PP": 44.213, "PSOE": 35.352, "VOX": 16.907, "FA": 2.588, "POD": 0.472, "FO": 0.468 }
+    },
+    {
+      "District ID": 7,
+      "District Name": "Bizkaia",
+      "Seats": 8,
+      "Region": "País Vasco",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "EHB", "PNV", "POD", "FO", "PACMA"],
+      "Votes": 714667,
+      "Baseline": { "PP": 14.448, "PSOE": 28.824, "VOX": 3.527, "FA": 2.702, "EHB": 28.547, "PNV": 20.977, "POD": 0.381, "FO": 0.26, "PACMA": 0.334 }
+    },
+    {
+      "District ID": 8,
+      "District Name": "Gipuzkoa",
+      "Seats": 6,
+      "Region": "País Vasco",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "EHB", "PNV", "POD", "FO", "PACMA"],
+      "Votes": 436644,
+      "Baseline": { "PP": 11.145, "PSOE": 25.569, "VOX": 2.657, "FA": 2.175, "EHB": 39.054, "PNV": 18.419, "POD": 0.382, "FO": 0.264, "PACMA": 0.334 }
+    },
+    {
+      "District ID": 9,
+      "District Name": "Araba/Álava",
+      "Seats": 4,
+      "Region": "País Vasco",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "EHB", "PNV", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 200650,
+      "Baseline": { "PP": 20.304, "PSOE": 29.888, "VOX": 5.299, "FA": 2.523, "EHB": 27.002, "PNV": 13.32, "SALF": 0.74, "POD": 0.337, "FO": 0.261, "PACMA": 0.328 }
+    },
+    {
+      "District ID": 10,
+      "District Name": "Navarra",
+      "Seats": 5,
+      "Region": "Navarra",
+      "Active Parties": ["PSOE", "VOX", "FA", "EHB", "UPN", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 382377,
+      "Baseline": { "PSOE": 32.826, "VOX": 8.374, "FA": 3.606, "EHB": 22.375, "UPN": 31.001, "SALF": 0.79, "POD": 0.381, "FO": 0.314, "PACMA": 0.333 }
+    },
+    {
+      "District ID": 11,
+      "District Name": "La Rioja",
+      "Seats": 4,
+      "Region": "La Rioja",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 188857,
+      "Baseline": { "PP": 40.059, "PSOE": 37.632, "VOX": 18.041, "FA": 2.323, "SALF": 1.007, "POD": 0.319, "FO": 0.25, "PACMA": 0.37 }
+    },
+    {
+      "District ID": 12,
+      "District Name": "Huesca",
+      "Seats": 3,
+      "Region": "Aragón",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 126387,
+      "Baseline": { "PP": 38.816, "PSOE": 35.096, "VOX": 17.351, "FA": 6.206, "SALF": 1.332, "POD": 0.413, "FO": 0.403, "PACMA": 0.382 }
+    },
+    {
+      "District ID": 13,
+      "District Name": "Zaragoza",
+      "Seats": 7,
+      "Region": "Aragón",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 570779,
+      "Baseline": { "PP": 37.237, "PSOE": 27.428, "VOX": 19.4, "FA": 13.505, "SALF": 1.504, "POD": 0.391, "FO": 0.535 }
+    },
+    {
+      "District ID": 14,
+      "District Name": "Teruel",
+      "Seats": 3,
+      "Region": "Aragón",
+      "Active Parties": ["PP", "PSOE", "VOX", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 72130,
+      "Baseline": { "PP": 40.182, "PSOE": 36.237, "VOX": 21.068, "SALF": 1.313, "POD": 0.557, "FO": 0.374, "PACMA": 0.269 }
+    },
+    {
+      "District ID": 15,
+      "District Name": "León",
+      "Seats": 4,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 282124,
+      "Baseline": { "PP": 40.817, "PSOE": 37.602, "VOX": 17.451, "FA": 2.143, "SALF": 1.082, "POD": 0.354, "FO": 0.244, "PACMA": 0.307 }
+    },
+    {
+      "District ID": 16,
+      "District Name": "Zamora",
+      "Seats": 3,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 104947,
+      "Baseline": { "PP": 45.474, "PSOE": 33.367, "VOX": 17.724, "FA": 1.744, "SALF": 1.111, "POD": 0.318, "FO": 0.261 }
+    },
+    {
+      "District ID": 17,
+      "District Name": "Salamanca",
+      "Seats": 4,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 210064,
+      "Baseline": { "PP": 48.208, "PSOE": 30.599, "VOX": 17.816, "FA": 1.829, "SALF": 1.0, "POD": 0.332, "FO": 0.217 }
+    },
+    {
+      "District ID": 18,
+      "District Name": "Ávila",
+      "Seats": 3,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 100415,
+      "Baseline": { "PP": 45.898, "PSOE": 29.865, "VOX": 20.476, "FA": 1.884, "SALF": 1.208, "POD": 0.406, "FO": 0.263 }
+    },
+    {
+      "District ID": 19,
+      "District Name": "Segovia",
+      "Seats": 3,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 93413,
+      "Baseline": { "PP": 44.47, "PSOE": 32.396, "VOX": 18.056, "FA": 2.822, "SALF": 1.186, "POD": 0.459, "FO": 0.314, "PACMA": 0.297 }
+    },
+    {
+      "District ID": 20,
+      "District Name": "Soria",
+      "Seats": 2,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 48451,
+      "Baseline": { "PP": 49.109, "PSOE": 35.481, "VOX": 12.604, "FA": 1.554, "SALF": 0.737, "POD": 0.361, "FO": 0.153 }
+    },
+    {
+      "District ID": 21,
+      "District Name": "Valladolid",
+      "Seats": 5,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 338593,
+      "Baseline": { "PP": 44.748, "PSOE": 33.691, "VOX": 16.514, "FA": 2.856, "SALF": 1.116, "POD": 0.412, "FO": 0.285, "PACMA": 0.379 }
+    },
+    {
+      "District ID": 22,
+      "District Name": "Palencia",
+      "Seats": 3,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 100479,
+      "Baseline": { "PP": 43.544, "PSOE": 35.243, "VOX": 17.343, "FA": 2.092, "SALF": 1.151, "POD": 0.342, "FO": 0.284 }
+    },
+    {
+      "District ID": 23,
+      "District Name": "Burgos",
+      "Seats": 4,
+      "Region": "Castilla y León",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 215343,
+      "Baseline": { "PP": 41.251, "PSOE": 35.934, "VOX": 17.562, "FA": 3.062, "SALF": 1.291, "POD": 0.439, "FO": 0.461 }
+    },
+    {
+      "District ID": 24,
+      "District Name": "Barcelona",
+      "Seats": 32,
+      "Region": "Cataluña",
+      "Active Parties": ["PP", "PSOE", "VOX", "ERC", "FA", "JxC", "SALF", "FO", "D21"],
+      "Votes": 3122439,
+      "Baseline": { "PP": 17.643, "PSOE": 30.481, "VOX": 10.51, "ERC": 19.889, "FA": 10.013, "JxC": 9.041, "SALF": 1.711, "FO": 0.347, "D21": 0.365 }
+    },
+    {
+      "District ID": 25,
+      "District Name": "Tarragona",
+      "Seats": 6,
+      "Region": "Cataluña",
+      "Active Parties": ["PP", "PSOE", "VOX", "ERC", "FA", "JxC", "SALF", "FO", "PACMA"],
+      "Votes": 436671,
+      "Baseline": { "PP": 16.018, "PSOE": 30.14, "VOX": 15.077, "ERC": 21.917, "FA": 4.389, "JxC": 9.357, "SALF": 2.135, "FO": 0.283, "PACMA": 0.686 }
+    },
+    {
+      "District ID": 26,
+      "District Name": "Lleida",
+      "Seats": 4,
+      "Region": "Cataluña",
+      "Active Parties": ["PP", "PSOE", "VOX", "ERC", "FA", "JxC", "FO", "PACMA"],
+      "Votes": 214033,
+      "Baseline": { "PP": 17.525, "PSOE": 28.147, "VOX": 10.509, "ERC": 24.046, "FA": 2.578, "JxC": 16.27, "FO": 0.297, "PACMA": 0.627 }
+    },
+    {
+      "District ID": 27,
+      "District Name": "Girona",
+      "Seats": 6,
+      "Region": "Cataluña",
+      "Active Parties": ["PP", "PSOE", "VOX", "ERC", "FA", "JxC", "FO", "PACMA"],
+      "Votes": 385755,
+      "Baseline": { "PP": 12.93, "PSOE": 29.325, "VOX": 12.733, "ERC": 21.085, "FA": 4.348, "JxC": 18.381, "FO": 0.322, "PACMA": 0.875 }
+    },
+    {
+      "District ID": 28,
+      "District Name": "Illes Balears",
+      "Seats": 8,
+      "Region": "Illes Balears",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "FO"],
+      "Votes": 584959,
+      "Baseline": { "PP": 35.17, "PSOE": 27.928, "VOX": 20.621, "FA": 13.016, "SALF": 2.746, "FO": 0.518 }
+    },
+    {
+      "District ID": 29,
+      "District Name": "Castellón",
+      "Seats": 5,
+      "Region": "Comunitat Valenciana",
+      "Active Parties": ["PP", "PSOE", "VOX", "CFV", "SALF", "FO", "PACMA"],
+      "Votes": 342201,
+      "Baseline": { "PP": 34.338, "PSOE": 30.108, "VOX": 20.721, "CFV": 11.764, "SALF": 2.129, "FO": 0.425, "PACMA": 0.513 }
+    },
+    {
+      "District ID": 30,
+      "District Name": "Valencia",
+      "Seats": 16,
+      "Region": "Comunitat Valenciana",
+      "Active Parties": ["PP", "PSOE", "VOX", "CFV", "SALF", "FO", "PACMA"],
+      "Votes": 1578502,
+      "Baseline": { "PP": 33.673, "PSOE": 26.968, "VOX": 20.087, "CFV": 16.082, "SALF": 2.108, "FO": 0.476, "PACMA": 0.606 }
+    },
+    {
+      "District ID": 31,
+      "District Name": "Alicante",
+      "Seats": 12,
+      "Region": "Comunitat Valenciana",
+      "Active Parties": ["PP", "PSOE", "VOX", "CFV", "SALF", "FO", "PACMA"],
+      "Votes": 1010011,
+      "Baseline": { "PP": 36.905, "PSOE": 28.091, "VOX": 21.347, "CFV": 10.061, "SALF": 2.317, "FO": 0.607, "PACMA": 0.671 }
+    },
+    {
+      "District ID": 32,
+      "District Name": "Murcia",
+      "Seats": 10,
+      "Region": "Región de Murcia",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 856623,
+      "Baseline": { "PP": 41.153, "PSOE": 26.804, "VOX": 25.395, "FA": 3.766, "SALF": 2.204, "POD": 0.377, "FO": 0.301 }
+    },
+    {
+      "District ID": 33,
+      "District Name": "Madrid",
+      "Seats": 38,
+      "Region": "Comunidad de Madrid",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA", "D21"],
+      "Votes": 4067732,
+      "Baseline": { "PP": 40.82, "PSOE": 25.681, "VOX": 16.458, "FA": 12.634, "SALF": 1.525, "POD": 1.021, "FO": 0.382, "PACMA": 0.449, "D21": 1.03 }
+    },
+    {
+      "District ID": 34,
+      "District Name": "Albacete",
+      "Seats": 4,
+      "Region": "Castilla-La Mancha",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 238249,
+      "Baseline": { "PP": 41.452, "PSOE": 32.504, "VOX": 21.22, "FA": 2.438, "SALF": 1.393, "POD": 0.296, "FO": 0.267, "PACMA": 0.431 }
+    },
+    {
+      "District ID": 35,
+      "District Name": "Ciudad Real",
+      "Seats": 5,
+      "Region": "Castilla-La Mancha",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "POD", "FO"],
+      "Votes": 301646,
+      "Baseline": { "PP": 43.371, "PSOE": 33.441, "VOX": 20.014, "FA": 2.406, "POD": 0.323, "FO": 0.445 }
+    },
+    {
+      "District ID": 36,
+      "District Name": "Cuenca",
+      "Seats": 3,
+      "Region": "Castilla-La Mancha",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 117559,
+      "Baseline": { "PP": 40.128, "PSOE": 35.669, "VOX": 20.345, "FA": 1.86, "SALF": 1.134, "POD": 0.347, "FO": 0.208, "PACMA": 0.31 }
+    },
+    {
+      "District ID": 37,
+      "District Name": "Guadalajara",
+      "Seats": 3,
+      "Region": "Castilla-La Mancha",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 160676,
+      "Baseline": { "PP": 36.901, "PSOE": 32.859, "VOX": 23.28, "FA": 3.747, "SALF": 2.316, "POD": 0.527, "FO": 0.371 }
+    },
+    {
+      "District ID": 38,
+      "District Name": "Toledo",
+      "Seats": 6,
+      "Region": "Castilla-La Mancha",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 434904,
+      "Baseline": { "PP": 38.259, "PSOE": 32.295, "VOX": 24.056, "FA": 2.781, "SALF": 1.863, "POD": 0.396, "FO": 0.349 }
+    },
+    {
+      "District ID": 39,
+      "District Name": "Badajoz",
+      "Seats": 5,
+      "Region": "Extremadura",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 412670,
+      "Baseline": { "PP": 39.918, "PSOE": 38.506, "VOX": 17.172, "FA": 2.296, "SALF": 1.492, "POD": 0.405, "FO": 0.211 }
+    },
+    {
+      "District ID": 40,
+      "District Name": "Cáceres",
+      "Seats": 4,
+      "Region": "Extremadura",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "SALF", "POD", "FO"],
+      "Votes": 245691,
+      "Baseline": { "PP": 38.955, "PSOE": 39.093, "VOX": 17.793, "FA": 2.144, "SALF": 1.293, "POD": 0.477, "FO": 0.247 }
+    },
+    {
+      "District ID": 41,
+      "District Name": "Almería",
+      "Seats": 6,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 372595,
+      "Baseline": { "PP": 39.452, "PSOE": 27.868, "VOX": 26.39, "FA": 1.376, "AA": 2.149, "SALF": 2.124, "POD": 0.2, "FO": 0.142, "PACMA": 0.298 }
+    },
+    {
+      "District ID": 42,
+      "District Name": "Cádiz",
+      "Seats": 8,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 746324,
+      "Baseline": { "PP": 32.411, "PSOE": 26.156, "VOX": 20.069, "FA": 1.979, "AA": 15.715, "SALF": 2.846, "POD": 0.214, "FO": 0.179, "PACMA": 0.431 }
+    },
+    {
+      "District ID": 43,
+      "District Name": "Córdoba",
+      "Seats": 6,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 491793,
+      "Baseline": { "PP": 37.368, "PSOE": 28.254, "VOX": 18.145, "FA": 3.492, "AA": 9.906, "SALF": 2.107, "POD": 0.24, "FO": 0.191, "PACMA": 0.298 }
+    },
+    {
+      "District ID": 44,
+      "District Name": "Granada",
+      "Seats": 7,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 571117,
+      "Baseline": { "PP": 35.318, "PSOE": 30.254, "VOX": 21.236, "FA": 2.34, "AA": 8.063, "SALF": 2.014, "POD": 0.289, "FO": 0.169, "PACMA": 0.316 }
+    },
+    {
+      "District ID": 45,
+      "District Name": "Huelva",
+      "Seats": 5,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 299930,
+      "Baseline": { "PP": 34.437, "PSOE": 32.516, "VOX": 20.667, "FA": 1.73, "AA": 7.326, "SALF": 2.541, "POD": 0.257, "FO": 0.159, "PACMA": 0.367 }
+    },
+    {
+      "District ID": 46,
+      "District Name": "Jaén",
+      "Seats": 5,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 395221,
+      "Baseline": { "PP": 36.849, "PSOE": 34.641, "VOX": 20.321, "FA": 2.026, "AA": 3.744, "SALF": 1.627, "POD": 0.298, "FO": 0.158, "PACMA": 0.336 }
+    },
+    {
+      "District ID": 47,
+      "District Name": "Málaga",
+      "Seats": 11,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 921830,
+      "Baseline": { "PP": 36.096, "PSOE": 23.839, "VOX": 22.219, "FA": 2.887, "AA": 11.234, "SALF": 2.78, "POD": 0.247, "FO": 0.17, "PACMA": 0.526 }
+    },
+    {
+      "District ID": 48,
+      "District Name": "Sevilla",
+      "Seats": 12,
+      "Region": "Andalucía",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "AA", "SALF", "POD", "FO", "PACMA"],
+      "Votes": 1231276,
+      "Baseline": { "PP": 32.357, "PSOE": 29.195, "VOX": 17.053, "FA": 3.09, "AA": 14.703, "SALF": 2.639, "POD": 0.364, "FO": 0.188, "PACMA": 0.411 }
+    },
+    {
+      "District ID": 49,
+      "District Name": "Las Palmas",
+      "Seats": 8,
+      "Region": "Canarias",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "CC", "SALF", "FO", "PACMA"],
+      "Votes": 622277,
+      "Baseline": { "PP": 28.636, "PSOE": 29.446, "VOX": 19.459, "FA": 7.603, "CC": 11.189, "SALF": 2.909, "FO": 0.295, "PACMA": 0.464 }
+    },
+    {
+      "District ID": 50,
+      "District Name": "Santa Cruz de Tenerife",
+      "Seats": 7,
+      "Region": "Canarias",
+      "Active Parties": ["PP", "PSOE", "VOX", "FA", "CC", "SALF", "FO", "PACMA"],
+      "Votes": 576776,
+      "Baseline": { "PP": 30.344, "PSOE": 30.636, "VOX": 19.878, "FA": 5.21, "CC": 10.306, "SALF": 2.798, "FO": 0.264, "PACMA": 0.565 }
+    },
+    {
+      "District ID": 51,
+      "District Name": "Ceuta",
+      "Seats": 1,
+      "Region": "Ceuta",
+      "Active Parties": ["PP", "PSOE", "VOX", "SALF", "POD", "FO"],
+      "Votes": 45234,
+      "Baseline": { "PP": 45.114, "PSOE": 38.071, "VOX": 15.3, "SALF": 0.665, "POD": 0.486, "FO": 0.363 }
+    },
+    {
+      "District ID": 52,
+      "District Name": "Melilla",
+      "Seats": 1,
+      "Region": "Melilla",
+      "Active Parties": ["PP", "PSOE", "VOX", "SALF", "FO"],
+      "Votes": 39533,
+      "Baseline": { "PP": 38.722, "PSOE": 50.565, "VOX": 9.311, "SALF": 1.07, "FO": 0.331 }
+    }
+  ],
+  "regionalPolling": {
+    "columns": ["Galicia", "Asturias", "Cantabria", "País Vasco", "Navarra", "La Rioja", "Aragón", "Castilla y León", "Cataluña", "Illes Balears", "Comunitat Valenciana", "Región de Murcia", "Comunidad de Madrid", "Castilla-La Mancha", "Extremadura", "Andalucía", "Canarias", "Ceuta", "Melilla"],
+    "PP": [43.2542, 34.5954, 44.2126, 14.2503, 0.0, 40.0589, 37.7722, 44.1595, 17.0292, 35.1696, 34.8647, 41.1526, 40.8201, 40.098, 39.5584, 34.879, 29.4574, 45.1143, 38.7221],
+    "PSOE": [29.9037, 33.6527, 35.352, 27.9306, 32.8257, 37.6316, 29.5139, 34.1197, 30.218, 27.9285, 27.7215, 26.8043, 25.6812, 32.9995, 38.725, 28.3185, 30.0185, 38.0709, 50.5654],
+    "VOX": [7.2528, 18.1387, 16.9069, 3.5091, 8.3745, 18.0412, 19.22, 17.4018, 11.1959, 20.6214, 20.5953, 25.395, 16.4583, 22.096, 17.4035, 20.1928, 19.6605, 15.3004, 9.3112],
+    "ERC": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 20.4266, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "FA": [1.6565, 11.1986, 2.5882, 2.5052, 3.6061, 2.3229, 11.0396, 2.3673, 8.5143, 13.0161, 0.0, 3.7663, 12.6335, 2.6629, 2.239, 2.5504, 6.4515, 0.0, 0.0],
+    "EHB": [0.0, 0.0, 0.0, 31.7112, 22.3753, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "JxC": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.3127, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "AA": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.7638, 0.0, 0.0, 0.0],
+    "CFV": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 13.5028, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "BNG": [16.6681, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "PNV": [0.0, 0.0, 0.0, 19.0144, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "CC": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.764, 0.0, 0.0],
+    "UPN": [0.0, 0.0, 0.0, 0.0, 31.0008, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "SALF": [0.8366, 0.9724, 0.0, 0.1098, 0.7895, 1.0066, 1.4578, 1.1188, 1.5087, 2.7463, 2.1828, 2.2041, 1.525, 1.3148, 1.4179, 2.4493, 2.8555, 0.6654, 1.07],
+    "POD": [0.2237, 0.6157, 0.4723, 0.3749, 0.381, 0.3188, 0.4102, 0.3834, 0.0, 0.0, 0.0, 0.3768, 1.0209, 0.3715, 0.4317, 0.2758, 0.0, 0.4864, 0.0],
+    "FO": [0.2044, 0.4146, 0.468, 0.2613, 0.3136, 0.2505, 0.4982, 0.2872, 0.3355, 0.518, 0.5152, 0.3008, 0.3825, 0.3462, 0.2245, 0.1741, 0.2802, 0.3626, 0.3314],
+    "PACMA": [0.0, 0.4119, 0.0, 0.3331, 0.3334, 0.3696, 0.088, 0.1623, 0.1855, 0.0, 0.6178, 0.0, 0.449, 0.111, 0.0, 0.3964, 0.5123, 0.0, 0.0],
+    "D21": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2737, 0.0, 0.0, 0.0, 1.0295, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  },
+  "scenarios": {
+    "PP + Vox + UPN": ["PP", "VOX", "UPN"],
+    "PP + Vox": ["PP", "VOX"],
+    "Left and nationalists": ["PSOE", "FA", "CFV", "ERC", "JxC", "EHB", "PNV", "BNG", "CC", "AA"],
+    "PSOE + Frente Amplio + Compromís": ["PSOE", "FA", "CFV"],
+    "Grand coalition": ["PP", "PSOE"]
+  }
+}
