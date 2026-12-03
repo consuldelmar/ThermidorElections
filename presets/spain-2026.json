@@ -3,7 +3,7 @@
   "title": "Congress of Deputies of Spain",
   "titleHighlight": "Spain",
   "election": "General election, 29 November 2026",
-  "source": "Votes by province: provisional count of the Ministry of the Interior (99.99% counted, without the vote from abroad), via generales29n.com. Compass positions: set by the author; the parties new since 2023 are estimates on the same scales.",
+  "source": "Votes by province: provisional count of the Ministry of the Interior (99.99% counted, without the vote from abroad), via generales29n.com. Compass positions and vote transfers (used under STV): set by the author.",
   "notes": "Shares are among the 18 lists included (98.1% of valid votes): the 13 that won seats plus SALF, Podemos, Frente Obrero, PACMA and Democracia21, each only in the provinces where it stood. Minor lists and blank votes are left out. Regional brands count as one party: PSC, PSdeG, PSE-EE, PSIB and PSN as PSOE; Comuns, CHA, Ara Més, the Galician and Basque lists and Unidad del Pueblo Canario as Frente Amplio. In the Valencian Community, Podemos ran inside Compromís–EUPV–Podem–ERPV; in Ceuta, as Paz, Casa y Trabajo. UPN–PP is the joint list in Navarra. D'Hondt in each province with the 3% threshold, applied to the listed parties' votes. Seats are provisional until the general count adds the vote from abroad.",
   "system": { "type": "dhondt", "threshold": 3 },
   "swing": "proportional",
@@ -19,20 +19,20 @@
     { "id": "PSOE", "name": "Partido Socialista Obrero Español", "colour": "#E30613", "lr": 4, "al": 3.5, "share": 29.45 },
     { "id": "VOX", "name": "Vox", "colour": "#63BE21", "lr": 8, "al": 9, "share": 16.42 },
     { "id": "ERC", "name": "Esquerra Republicana de Catalunya", "colour": "#FFB232", "lr": 3, "al": 3, "share": 3.06 },
-    { "id": "FA", "name": "Frente Amplio", "colour": "#D81B60", "lr": 2, "al": 2, "share": 5.45 },
+    { "id": "FA", "name": "Frente Amplio", "colour": "#D81B60", "lr": 2, "al": 2.5, "share": 5.45 },
     { "id": "EHB", "name": "EH Bildu", "colour": "#A3C940", "lr": 2, "al": 1.5, "share": 1.85 },
     { "id": "JxC", "name": "Junts per Catalunya", "colour": "#20C0B2", "lr": 7, "al": 5.5, "share": 1.55 },
     { "id": "AA", "name": "Adelante Andalucía", "colour": "#2E9E6B", "lr": 1.5, "al": 2.5, "share": 1.95 },
-    { "id": "CFV", "name": "Compromís–EUPV–Podem–ERPV", "colour": "#F07D00", "lr": 2.5, "al": 2, "share": 1.43 },
+    { "id": "CFV", "name": "Compromís–EUPV–Podem–ERPV", "colour": "#F07D00", "lr": 1.5, "al": 2.5, "share": 1.43 },
     { "id": "BNG", "name": "Bloque Nacionalista Galego", "colour": "#7FB2E5", "lr": 1.5, "al": 2, "share": 1.03 },
     { "id": "PNV", "name": "EAJ-PNV", "colour": "#1B7A3E", "lr": 5.5, "al": 5, "share": 0.93 },
     { "id": "CC", "name": "Coalición Canaria–Primero Canarias", "colour": "#F2D21B", "lr": 6, "al": 5, "share": 0.47 },
     { "id": "UPN", "name": "UPN–PP (Navarra)", "colour": "#2A52BE", "lr": 7, "al": 6.5, "share": 0.43 },
     { "id": "SALF", "name": "Se Acabó La Fiesta", "colour": "#6D4C41", "lr": 8.5, "al": 8, "share": 1.67 },
-    { "id": "POD", "name": "Podemos", "colour": "#6B2D83", "lr": 1, "al": 2.5, "share": 0.33 },
+    { "id": "POD", "name": "Podemos", "colour": "#6B2D83", "lr": 1, "al": 2, "share": 0.33 },
     { "id": "FO", "name": "Frente Obrero", "colour": "#A52A2A", "lr": 2, "al": 8.5, "share": 0.32 },
-    { "id": "PACMA", "name": "Partido Animalista con el Medio Ambiente", "colour": "#7CB342", "lr": 3.5, "al": 2.5, "share": 0.3 },
-    { "id": "D21", "name": "Democracia21", "colour": "#00838F", "lr": 5.5, "al": 3.5, "share": 0.19 }
+    { "id": "PACMA", "name": "Partido Animalista con el Medio Ambiente", "colour": "#7CB342", "lr": 4.5, "al": 2.5, "share": 0.3 },
+    { "id": "D21", "name": "Democracia21", "colour": "#00838F", "lr": 6, "al": 3, "share": 0.19 }
   ],
   "secondAxis": { "low": "Liberty", "high": "Authority", "weight": 50 },
   "regions": ["Galicia", "Asturias", "Cantabria", "País Vasco", "Navarra", "La Rioja", "Aragón", "Castilla y León", "Cataluña", "Illes Balears", "Comunitat Valenciana", "Región de Murcia", "Comunidad de Madrid", "Castilla-La Mancha", "Extremadura", "Andalucía", "Canarias", "Ceuta", "Melilla"],
@@ -527,6 +527,27 @@
     "PACMA": [0.0, 0.4119, 0.0, 0.3331, 0.3334, 0.3696, 0.088, 0.1623, 0.1855, 0.0, 0.6178, 0.0, 0.449, 0.111, 0.0, 0.3964, 0.5123, 0.0, 0.0],
     "D21": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2737, 0.0, 0.0, 0.0, 1.0295, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
   },
+  "transfers": {
+    "columns": ["PP", "PSOE", "VOX", "ERC", "FA", "EHB", "JxC", "AA", "CFV", "BNG", "PNV", "CC", "UPN", "SALF", "POD", "FO", "PACMA", "D21", "None", "Kept"],
+    "PP": [0, 4, 20, 0, 0, 0, 10, 0, 0, 1, 7, 7, 17, 9, 0, 1, 1, 12, 11, 85],
+    "PSOE": [4, 0, 3, 8, 14, 6, 1, 7, 6, 5, 6, 6, 0, 0, 10, 0, 7, 7, 10, 85],
+    "VOX": [27, 0, 0, 0, 0, 0, 2, 0, 0, 0, 4, 2, 14, 19, 0, 4, 0, 2, 26, 85],
+    "ERC": [3, 18, 2, 0, 26, 0, 11, 0, 0, 0, 0, 0, 0, 0, 13, 3, 9, 4, 11, 85],
+    "FA": [0, 14, 0, 12, 0, 12, 0, 9, 9, 9, 2, 2, 0, 0, 14, 2, 2, 1, 12, 85],
+    "EHB": [0, 14, 0, 0, 22, 0, 0, 0, 0, 0, 11, 0, 0, 2, 19, 4, 6, 4, 18, 85],
+    "JxC": [21, 12, 13, 15, 3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 2, 3, 4, 6, 15, 85],
+    "AA": [5, 14, 2, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 2, 19, 4, 4, 3, 19, 85],
+    "CFV": [3, 20, 2, 0, 26, 0, 0, 0, 0, 0, 0, 0, 0, 2, 18, 3, 5, 4, 17, 85],
+    "BNG": [2, 18, 2, 0, 30, 0, 0, 0, 0, 0, 0, 0, 0, 1, 18, 3, 4, 3, 19, 85],
+    "PNV": [10, 21, 4, 0, 10, 15, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 7, 13, 11, 85],
+    "CC": [27, 22, 13, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 1, 5, 7, 12, 85],
+    "UPN": [0, 12, 22, 0, 9, 17, 0, 0, 0, 0, 0, 0, 0, 6, 1, 2, 4, 12, 15, 85],
+    "SALF": [19, 1, 30, 0, 0, 0, 7, 0, 0, 0, 5, 6, 8, 0, 0, 3, 0, 2, 19, 85],
+    "POD": [1, 8, 0, 0, 18, 13, 2, 15, 0, 13, 3, 0, 0, 1, 0, 1, 5, 3, 17, 85],
+    "FO": [21, 3, 21, 0, 2, 0, 1, 1, 0, 0, 0, 4, 4, 18, 6, 0, 1, 1, 17, 85],
+    "PACMA": [2, 10, 2, 7, 7, 5, 4, 4, 6, 4, 7, 6, 4, 3, 7, 3, 0, 6, 13, 85],
+    "D21": [22, 18, 4, 7, 7, 0, 11, 0, 0, 0, 0, 0, 0, 4, 3, 3, 9, 0, 12, 85]
+  },
   "scenarios": {
     "PP + Vox + UPN": ["PP", "VOX", "UPN"],
     "PP + Vox": ["PP", "VOX"],
@@ -534,4 +555,5 @@
     "PSOE + Frente Amplio + Compromís": ["PSOE", "FA", "CFV"],
     "Grand coalition": ["PP", "PSOE"]
   }
+}
 }
