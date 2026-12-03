@@ -8077,7 +8077,7 @@ async function choosePreset(file) {
   const back = () => { sel.value = currentPreset === null ? '__file' : currentPreset; };
   if (file === '__file' || file === currentPreset) return back();
   const p = presetList.find(x => x.file === file);
-  const name = file ? (p ? p.name : file) : 'Higher Thermidor';
+  const name = file ? (p ? p.name + (p.election ? ' (' + p.election + ')' : '') : file) : 'Higher Thermidor';
   if (!confirm(`Load ${name}? Parties, districts and settings will be replaced. Changes not saved with Download Config will be lost.`)) return back();
   const clearRuns = () => {
     selected.clear();
