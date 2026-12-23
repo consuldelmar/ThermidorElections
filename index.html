@@ -1874,6 +1874,8 @@ button:has(> .ico.l), a:has(> .ico.l), label:has(> .ico.l) { white-space: nowrap
       <button class="mbtn" onclick="renumberDistricts()"
         data-help="Renumber" data-help-text="Gives every district back its automatic name (Region-number). Names you typed are lost.">Renumber</button>
       <button class="mbtn" onclick="addDistrict()">+ Add District</button>
+            <button class="mbtn" onclick="singleDistrict()"
+        data-help="One district" data-help-text="Turns the whole country into one district holding every seat, with no regions, so seats follow the national vote. Use it with D'Hondt or Sainte-Laguë, as in the Netherlands and New Zealand.">One District</button>
       <button class="mbtn" onclick="cancelDistrictModal()" title="Close without keeping your changes (Esc)">Cancel</button>
       <button class="mbtn ok" onclick="closeDistrictModal()">Apply &amp; Close</button>
     </div>
@@ -6905,7 +6907,22 @@ function renumberDistricts() {
   applyAutoNames(draftDistricts, true);
   buildDistrictTable();
 }
-
+// The whole country as one district holding every seat, with no regions:
+// seats then follow the national vote, as in the Netherlands or New Zealand.
+function singleDistrict() {
+  const total = draftDistricts.reduce((a, d) => a + d.seats, 0) || 100;
+  const typed = prompt('How many seats does the nationwide district have?', total);
+  if (typed === null) return;
+  const seats = Number(typed.trim());
+  if (!Number.isInteger(seats) || seats < 1 || seats > 100000) return alert('Enter a whole number of seats between 1 and 100000.');
+  if ((draftDistricts.length > 1 || draftRegions.length) &&
+      !confirm(`Replace your ${draftDistricts.length} districts and ${draftRegions.length} regions with one nationwide district of ${seats} seats? Regional vote figures set with the R button will be lost.`)) return;
+  draftDistricts = [{ id: 1, name: 'Nationwide', custom: true, seats, region: null, parties: new Set(partyIds()) }];
+  draftRegions = [];
+  draftRegionOrigins = [];
+  buildDistrictTable();
+  document.querySelector('#dist-modal .modal-body').scrollTop = 0;
+}
 // A new region gets the first free "Region N" name, so two can't share one.
 function addRegion() {
   let k = draftRegions.length + 1;
